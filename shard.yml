@@ -1,0 +1,12 @@
+name: curl_cffi
+version: 0.1.0
+
+authors:
+  - Vitalii Elenhaupt <velenhaupt@gmail.com>
+
+description: |
+  Crystal HTTP client with browser TLS fingerprint impersonation, powered by libcurl-impersonate.
+
+crystal: ">= 1.10.0"
+
+license: MIT
